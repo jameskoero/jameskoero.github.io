@@ -53,7 +53,7 @@ AUC 0.9717, F1 0.9022, cross-validation 0.9727, 2,308 rows. Retracted with a Zen
 
 ## Status statements
 
-Sokoni: backend scaffolded, agent logic not built. Retrieval-augmented generation and fine-tuning: learning, nothing shipped.
+Sokoni: backend scaffolded, agent logic not built. Fine-tuning: learning, nothing shipped. Retrieval-augmented generation: see 23 Dec 2026.
 
 ## Rule
 
@@ -88,3 +88,10 @@ All figures read from github.com/jameskoero/nyando-flood-ai at commit 0c63e78.
 | Phase L: land cover adds no within-class discrimination on Block A; observed clay adds discrimination | docs/PHASE_L_RESULTS.json (claims.d14, claims.d55) | Verified | 18 Nov 2026 |
 | Retraction: 0.9717 / 0.9022 / 0.9727; 2 flood rows of 2,308; SMOTE before split; erratum on both records 2026-11-03; bare 4-feature logistic 0.841 | nyando-flood-ai README.md lines 10, 72, 208 | Verified | 18 Nov 2026 |
 | Certificates: Google Developers Launchpad Certificate of Excellence (2023, Excellent); Programiz Python Basic | Existing Experience page and CV | Carried over, not re-verified | 18 Nov 2026 |
+
+## Added 23 Dec 2026
+
+| Claim | Source | Status | Last checked |
+|---|---|---|---|
+| ChurchOS has a LangGraph assistant and RAG document search (supersedes the 16 Nov "nothing shipped" lines) | ChurchOS backend/intelligence/graph.py and rag.py on main | Verified in code; live use of document search not checked | 23 Dec 2026 |
+| Non-engineers use ChurchOS and AfriCareer/AfriSalaries | author statement | Author statement | 23 Dec 2026 |
