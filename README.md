@@ -20,7 +20,7 @@ Personal portfolio of James Koero, an independent ML engineer in Kisumu, Kenya. 
 | Certifications | `/certifications/` |
 | Not-found page | `404.html` |
 
-CV downloads: `James_Koero_CV.pdf` (Machine Learning), `James_Koero_CV_MLOps.pdf`, `James_Koero_CV_LLM.pdf`.
+CV download: `James_Koero_CV.pdf`. The older `_MLOps` and `_LLM` addresses serve the same current CV, so links already shared keep working.
 
 The homepage valley illustration with a water-level slider is labelled as an illustration, not survey data.
 
@@ -30,9 +30,10 @@ The homepage valley illustration with a water-level slider is labelled as an ill
   [Code](https://github.com/jameskoero/nyando-flood-ai) | [Dashboard](https://nyando-flood-ai.vercel.app) | [Zenodo record](https://doi.org/10.5281/zenodo.23919053)
 - **Loan Risk Assessment.** Loan default risk model with a Flask API. Cross-validated ROC-AUC 0.916 and held-out test ROC-AUC 0.791; both numbers are shown.
   [Code](https://github.com/jameskoero/loan-risk-assessment)
-- **AfriSalaries.** Salary-band model and API for 8 African markets, trained on 1,526 real records. 59.5% band accuracy; two regression designs were tried and rejected.
+- **AfriCareer Intelligence** (formerly AfriSalaries). Salary and career platform, used by non-engineers. 66.5% three-band accuracy on rolling 2023 to 2025 data; four newer designs were tested and none beat it.
+  [App](https://africareer.vercel.app)
 
-Also on the site: ChurchOS (multi-tenant church-management SaaS, live at version 3.4.0), SegmentIQ (customer segmentation) and a Titanic baseline (hold-out ROC-AUC 0.8661). Every figure on the site comes from the linked repositories and records.
+Also on the site: ChurchOS (multi-tenant church-management SaaS with a LangGraph AI assistant and RAG document search), SegmentIQ (customer segmentation) and a Titanic baseline (hold-out ROC-AUC 0.8661). `CLAIMS.md` gives the source of every figure. The AfriCareer and ChurchOS repositories are private.
 
 ## How it is built
 

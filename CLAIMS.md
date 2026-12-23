@@ -31,11 +31,11 @@ AUC 0.9717, F1 0.9022, cross-validation 0.9727, 2,308 rows. Retracted with a Zen
 
 | Project | Claims | Source | Status | Last checked |
 |---|---|---|---|---|
-| AfriSalaries | XGBoost with TF-IDF and SHAP, 1,526 real records, 8 markets, 59.5% band accuracy, two regression designs rejected (R-squared 0.34, 0.38) | README, project notes | README | 15 Nov 2026 |
+| AfriSalaries V1 model | Retired and no longer quoted on the site; replaced by the AfriCareer rows added 23 Dec 2026 | afrisalaries docs/ml/MODEL_CARD.md | Superseded | 23 Dec 2026 |
 | Loan Default Risk | German Credit, test ROC-AUC 0.791, Gini 0.582, recall 0.833, threshold 0.22 from a 5:1 cost matrix | README | README | 15 Nov 2026 |
 | Titanic | hold-out ROC-AUC 0.8661, bootstrap 95% intervals, DOI 10.5281/zenodo.20387973 | README | README | 15 Nov 2026 |
 | SegmentIQ | K-Means, 5 segments, CSV batch upload, FastAPI and React | README | README | 15 Nov 2026 |
-| ChurchOS | JWT, 5-role access control (admin, pastor, secretary, treasurer, viewer), finance audit log, M-Pesa; version 3.4.0 live; billing, offline attendance, SMS with consent, regions, encrypted backups; 192 test functions in 26 files; 21 merged pull requests; own M-Pesa and SMS sign-in ship switched off. Flutterwave removed: only a key setting exists in backend/config.py, no routes | Repository at ea168c8: backend/app.py, backend/models.py, backend/routes/, backend/tests/; live /api/health | Verified | 18 Nov 2026 |
+| ChurchOS | JWT, 5-role access control (admin, pastor, secretary, treasurer, viewer), finance audit log, M-Pesa; version 3.4.0 live; billing, offline attendance, SMS with consent, regions, encrypted backups; 390 test functions in 52 files (counted 23 Dec 2026); own M-Pesa and SMS sign-in ship switched off. Flutterwave removed: only a key setting exists in backend/config.py, no routes | Repository at ea168c8: backend/app.py, backend/models.py, backend/routes/, backend/tests/; live /api/health | Verified | 18 Nov 2026 |
 | Kenya at Gold | 39 Olympic golds, four-dimension governance framework, code MIT, data CC-BY 4.0 | README | README | 15 Nov 2026 |
 
 ## Added 15 Nov 2026
@@ -66,7 +66,7 @@ If a number is not in this table, it does not go on the site, the CV or a profil
 | LLM advisory layer | POST /v2/advisory: Gemini, then Groq, then a template; ten named guard rules; providers write only summary and meaning; /v2/score never calls a provider; live-checked 29 Oct 2026 | project record | Recorded, re-read before publishing | 16 Nov 2026 |
 | Data licence | V2 data files ODbL 1.0; ward polygons CC BY 4.0; code MIT; legacy v1 files not covered | PR #108, deviation D37 closed | Recorded | 16 Nov 2026 |
 | Financial services experience | more than seven years in sales and sales management | author statement | Not documented by a file | 16 Nov 2026 |
-| LangGraph level | working knowledge, nothing shipped | author statement | Author statement | 16 Nov 2026 |
+| LangGraph level | working knowledge; built into the ChurchOS assistant and the Nyando chain | author statement (level); repositories (use) | Updated | 23 Dec 2026 |
 | Manuscript | in preparation, not submitted or published | author statement | Author statement | 16 Nov 2026 |
 | Next steps for AfriSalaries and SegmentIQ | drafted by Claude, per-band confusion matrix and baseline; cluster-quality measure | draft | Awaiting author approval | 16 Nov 2026 |
 | Next steps for Nyando Flood AI and ChurchOS | temporal-skill test, 26 sealed events, legacy endpoint retirement; billing, SMS, offline attendance | project record and README | Recorded | 16 Nov 2026 |
@@ -95,3 +95,10 @@ All figures read from github.com/jameskoero/nyando-flood-ai at commit 0c63e78.
 |---|---|---|---|
 | ChurchOS has a LangGraph assistant and RAG document search (supersedes the 16 Nov "nothing shipped" lines) | ChurchOS backend/intelligence/graph.py and rag.py on main | Verified in code; live use of document search not checked | 23 Dec 2026 |
 | Non-engineers use ChurchOS and AfriCareer/AfriSalaries | author statement | Author statement | 23 Dec 2026 |
+| AfriCareer V2 pay model: 2,906 rows, 2021 to 2025, ODbL 1.0 | afrisalaries data/survey_africa.csv, docs/ml/SALARY_DATA.md | Verified | 23 Dec 2026 |
+| 66.5% three-band accuracy, n 1,300, median local pay error 38.7% | reports/salary_v4_audit.json pooled_2023_2025 | Verified | 23 Dec 2026 |
+| Commonest band per country, same folds: 54.5% | reports/salary_v4_audit.json, yearly baselines weighted by rows scored | Computed | 23 Dec 2026 |
+| 2026 one-time test: 71.6% on 148, commonest band 64.9% | reports/salary_v2_test_2026.json | Verified | 23 Dec 2026 |
+| Four newer designs: best 67.1% against 68.1% for the live design on 2025 | docs/ml/SALARY_V3.md | Verified | 23 Dec 2026 |
+| Career agent (8 tools) and CV processing built and tested; live use not confirmed | api/agent/tools.py, api/cv/, implementation register | Verified in code | 23 Dec 2026 |
+| Public CV replaced; the three CV addresses serve one file, without a phone number | James_Koero_CV*.pdf | Updated | 23 Dec 2026 |

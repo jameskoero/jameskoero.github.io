@@ -15,6 +15,17 @@ if "0.971" in ny and "mappable" not in ny:
     print("0.971 shown without frame label"); bad += 1
 if "0.971" in txt.get("research/index.html", "") and "mappable" not in txt["research/index.html"]:
     print("0.971 shown without frame label on research"); bad += 1
+# retired claims must not come back (CLAIMS.md, 23 Dec 2026)
+retired = ("59.5%", "1,526", "192 automated", "afrisalaries.vercel.app", "github.com/jameskoero/afrisalaries", "github.com/jameskoero/churchos")
+for p, t in txt.items():
+    low = re.sub(r"\s+", " ", t.lower())
+    for f in retired:
+        if f in low: print("RETIRED CLAIM", f, "in", p); bad += 1
+    for part in re.split(r"[.<>]", low):
+        if re.search(r"\brag\b|retrieval-augmented|langgraph", part) and re.search(r"not shipped|nothing|not built", part):
+            print("RETIRED CLAIM: RAG or LangGraph described as not shipped in", p); bad += 1
+if len({open(f, "rb").read() for f in ("James_Koero_CV.pdf", "James_Koero_CV_MLOps.pdf", "James_Koero_CV_LLM.pdf")}) != 1:
+    print("CV files differ: the three addresses must serve the same current CV"); bad += 1
 # structure of the pages this pack owns
 own = [p for p in txt if p not in ("index.html", "resume/index.html", "404.html")]
 for p in own:
